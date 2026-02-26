@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Love Page</title>
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #ff9ecf, #ffc3e6);
+  font-family: Arial, sans-serif;
+  text-align: center;
+  overflow: hidden;
+}
+
+h1 {
+  margin-top: 100px;
+  font-size: 50px;
+  color: white;
+  text-shadow: 2px 2px 10px #ff4da6;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  font-size: 18px;
+  border: none;
+  background-color: #ff4da6;
+  color: white;
+  border-radius: 25px;
+  cursor: pointer;
+  box-shadow: 0 0 15px #ff66b3;
+}
+
+button:hover {
+  background-color: #ff1a8c;
+}
+
+#message {
+  display: none;
+  margin-top: 30px;
+  font-size: 22px;
+  color: white;
+  background: rgba(255, 0, 128, 0.3);
+  padding: 20px;
+  border-radius: 20px;
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+  animation: fadeIn 1.5s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+.hearts span {
+  position: absolute;
+  font-size: 30px;
+  animation: float 6s linear infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(100vh); opacity: 1; }
+  100% { transform: translateY(-10vh); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<h1>Love you Mody 💖😘</h1>
+
+<button onclick="showMessage()">Open Secret Message 💌</button>
+
+<div id="message">
+  You are the most special person in my life 💞  
+  Every moment with you is happiness 🥰  
+  Forever and always 💍💖
+</div>
+
+<div class="hearts">
+  <span style="left:10%;">💖</span>
+  <span style="left:30%; animation-delay:2s;">💘</span>
+  <span style="left:50%; animation-delay:4s;">💝</span>
+  <span style="left:70%; animation-delay:1s;">💗</span>
+  <span style="left:90%; animation-delay:3s;">💞</span>
+</div>
+
+<script>
+function showMessage() {
+  document.getElementById("message").style.display = "block";
+}
+</script>
+
+</body>
+</html>
